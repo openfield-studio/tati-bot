@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-01T00:05:17",
-  "date": "2026-11-30",
+  "updated": "2026-12-02T09:01:45",
+  "date": "2026-12-02",
   "regime": "bull",
-  "ma_gap_pct": -15.4,
+  "ma_gap_pct": -15.0,
   "action": "HOLD",
   "target": "1321",
-  "reason": "1321継続保有(通常のデフォルト状態、本日+2.19%、レジーム=bull)",
+  "reason": "1321継続保有(通常のデフォルト状態、本日+0.60%、レジーム=bull)",
   "holding": "long",
   "mode": "DRY-RUN"
 }
