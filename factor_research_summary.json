@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-01T12:10:00",
+  "updated": "2026-12-02T12:10:00",
   "cumulative_trials": 113,
   "loop_schedule": "クラウド探索: 毎日実行(2026-09-24に週次→日次へ変更) / ローカル検証待ち候補チェック(通知のみ): 毎日20:00 JST",
   "latest_run": {
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "status": "cloud_literature_no_new_candidate",
-    "summary": "クラウド日次探索実行(データ接続不可のため文献調査モード)。過去累計28日間で網羅済みの角度との重複を避け、WebSearchを6件実施。Ayres & Nalebuff Lifecycle Investing(年齢ベースのレバレッジ・デリスキング)は既存のグライドパス型と同型。Guyton-Klinger guardrails(退職後引出ルール)はCPPI/フロア型(P8で既にNO-GO)と同系統、かつ積立・引出のない運用への対象ミスマッチ。Shefrin & Statman Behavioral Portfolio Theory(査読済み、JFQA 2000)は発想自体に新規性はあるが実装すると静的な多資産構造分散(#31)・リスク制約付きケリー固定配分(#113)と同型。ambiguity aversion/robust control系はドローダウン制約の査読論文がヒットせず結局ポジションサイズの連続調整に帰着。日本語検索は査読研究なし。Grossman-Zhou(1993)の2020年代拡張論文も見つからず既存のドローダウン制約付きKelly系リストに含まれる系統。",
-    "note": "このクラウド環境は引き続きyfinance・J-Quants接続不可。低品質な候補を無理に絞り出さず、調査待ちキューへの新規追加は行わなかった(PushNotification不要)。累積試行数は文献調査のみのため113のまま変化なし(6の倍数でないため統合DSR再計算は対象外)。既存キュー#1〜#42はいずれも変化なし。詳細はSESSION_LOG項目216参照。"
+    "summary": "クラウド日次探索実行(データ接続不可のため文献調査モード)。過去累計29日間で網羅済みの角度との重複を避け、サブエージェントに委任しWebSearchを8件実施。レジームスイッチング配分(Ang & Bekaert、Jondeau & Pauli)・ボラティリティ・タイミング(Moreira & Muir)・動的リスクパリティは既存のHMM(#89、P3)・ボラティリティ・ターゲティング(#102、P1)と同型。Michaud resampled efficient frontierは静的配分選定手法で既存の静的多資産構造分散(#31・#106/#108)と対象重複。Kaminski & Lo (2014)のストップロスルール研究は査読済みだが実装可能な新規ファクター候補ではなく既存デッドクロス機構の説明枠に過ぎない。プロスペクト理論の動的サイジングは市場データでの定量実証を欠く。Campbell & Viceira長期戦略的資産配分は具体的トリガー・自由パラメータを持たない理論的主張。Rej, Seager, Bouchaud (2017)のドローダウン異常検定はCUSUM(#91)と同型。",
+    "note": "このクラウド環境は引き続きyfinance・J-Quants接続不可。低品質な候補を無理に絞り出さず、調査待ちキューへの新規追加は行わなかった(PushNotification不要)。累積試行数は文献調査のみのため113のまま変化なし(6の倍数でないため統合DSR再計算は対象外)。既存キュー#1〜#42はいずれも変化なし。詳細はSESSION_LOG項目217参照。"
   },
   "leaderboard": [
     {
