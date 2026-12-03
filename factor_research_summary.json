@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-02T12:10:00",
+  "updated": "2026-12-03T12:10:00",
   "cumulative_trials": 113,
   "loop_schedule": "クラウド探索: 毎日実行(2026-09-24に週次→日次へ変更) / ローカル検証待ち候補チェック(通知のみ): 毎日20:00 JST",
   "latest_run": {
-    "date": "2026-12-02",
-    "status": "cloud_literature_no_new_candidate",
-    "summary": "クラウド日次探索実行(データ接続不可のため文献調査モード)。過去累計29日間で網羅済みの角度との重複を避け、サブエージェントに委任しWebSearchを8件実施。レジームスイッチング配分(Ang & Bekaert、Jondeau & Pauli)・ボラティリティ・タイミング(Moreira & Muir)・動的リスクパリティは既存のHMM(#89、P3)・ボラティリティ・ターゲティング(#102、P1)と同型。Michaud resampled efficient frontierは静的配分選定手法で既存の静的多資産構造分散(#31・#106/#108)と対象重複。Kaminski & Lo (2014)のストップロスルール研究は査読済みだが実装可能な新規ファクター候補ではなく既存デッドクロス機構の説明枠に過ぎない。プロスペクト理論の動的サイジングは市場データでの定量実証を欠く。Campbell & Viceira長期戦略的資産配分は具体的トリガー・自由パラメータを持たない理論的主張。Rej, Seager, Bouchaud (2017)のドローダウン異常検定はCUSUM(#91)と同型。",
-    "note": "このクラウド環境は引き続きyfinance・J-Quants接続不可。低品質な候補を無理に絞り出さず、調査待ちキューへの新規追加は行わなかった(PushNotification不要)。累積試行数は文献調査のみのため113のまま変化なし(6の倍数でないため統合DSR再計算は対象外)。既存キュー#1〜#42はいずれも変化なし。詳細はSESSION_LOG項目217参照。"
+    "date": "2026-12-03",
+    "status": "cloud_literature_new_candidate_queued",
+    "summary": "クラウド日次探索実行(データ接続不可のため文献調査モード)。「追加トリガー」ではない発想を優先してWebSearchを8件実施。no-trade region型帯状リバランス・Omega比最適化・時間ベースデリスキング・risk-constrained Kelly・Jondeau & Paulyレジームスイッチング・プロスペクト理論的段階売却は既存の試行済み分類(トランチング#110・CDaR#41・CPPI#103・HMM#89等)と同型または実証対象を欠き不合格。唯一、Stanford Global Projects Centerの'Submergence(沈没度、ドローダウン+リカバリーを深さ・期間・経路の直線性で測る指標、Dane Rook/Ashby Monkら)'概念が、既存キュー#41(CDaR、下落幅の大きさのみ)とは異なり期間と資産間重複度を明示的に使う点で新規性ありと判断し、調査待ちキュー#43として追加した。",
+    "note": "このクラウド環境は引き続きyfinance・J-Quants接続不可。加えて本日、WebFetchによる外部サイト(interactivebrokers.com、alphaarchitect.com)への直接アクセスもネットワークポリシーで拒否されることを確認(二次解説記事はWebSearch要約のみで裏取り、一次資料は未確認)。累積試行数は文献調査のみのため113のまま変化なし(6の倍数でないため統合DSR再計算は対象外)。既存キュー#1〜#42は変化なし、新規に#43を追加。データ入手性は未確認と明記。詳細はSESSION_LOG項目218参照。"
   },
   "leaderboard": [
     {
